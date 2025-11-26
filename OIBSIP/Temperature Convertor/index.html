@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- main container whose background theme will represent season -->
+  <div class="page" id="page">
+    <div class="card">
+      <div class="card-header">
+        <div class="pill pill-left"></div>
+        <h1>TEMPERATURE CONVERTER</h1>
+        <div class="pill pill-right"></div>
+      </div>
+
+      <!-- Enter temperature row -->
+      <div class="row">
+        <label for="tempInput">Enter temperature</label>
+        <input
+          type="text"
+          id="tempInput"
+          placeholder="e.g. 0, 25, 40"
+        />
+        <span id="error"></span>
+      </div>
+
+      <!-- From & To units row -->
+      <div class="row">
+        <label>From &amp; To units</label>
+        <div class="unit-row">
+          <div class="unit-box">
+            <span class="unit-label">From</span>
+            <select id="fromUnit">
+              <option value="C">Celsius (°C)</option>
+              <option value="F">Fahrenheit (°F)</option>
+              <option value="K">Kelvin (K)</option>
+            </select>
+          </div>
+
+          <span class="arrow">⇄</span>
+
+          <div class="unit-box">
+            <span class="unit-label">To</span>
+            <select id="toUnit">
+              <option value="F">Fahrenheit (°F)</option>
+              <option value="C">Celsius (°C)</option>
+              <option value="K">Kelvin (K)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <button id="convertBtn">
+        <span>Convert Temperature</span>
+      </button>
+
+      <div class="info-panel">
+        <p id="resultText" class="result-text">
+          No temperature to convert yet.
+        </p>
+        <p id="tempMood" class="temp-mood">
+          Season will appear here based on temperature in °C.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

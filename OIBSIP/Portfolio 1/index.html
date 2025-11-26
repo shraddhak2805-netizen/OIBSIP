@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Left panel like LEVEL 1 TASK 2 -->
+        <aside class="side-panel">
+            <h2 class="level">LEVEL 1</h2>
+            <p class="task">TASK 2</p>
+
+            <div class="icon-box">
+                <!-- simple “screen” icon using HTML only -->
+                <div class="screen">
+                    <div class="bar"></div>
+                    <div class="content-square"></div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main portfolio content -->
+        <main class="portfolio">
+            <header class="hero">
+                <div class="hero-text">
+                    <h1>Shraddha Khalokar</h1>
+                    <p class="tagline">
+                        <strong>Web Developer</strong><br />
+                        <small>
+                            I build responsive, dynamic and user-friendly websites using HTML, CSS, JavaScript and modern technologies.
+                        </small><br />
+                        <small>
+                            I am passionate about turning ideas into functional web experiences.
+                        </small>
+                    </p>
+                </div>
+
+                <!-- BIG PROFILE IMAGE -->
+                <div class="hero-image">
+                    <img src="shraddha.jpg" alt="Shraddha Khalokar" />
+                </div>
+            </header>
+
+            <section class="about">
+                <h2>About Me</h2>
+                <p>
+                    I enjoy creating clean and simple web pages using HTML and CSS.
+                    This portfolio is a small showcase of my practice work and skills.
+                    I’m continuously learning front-end development and improving my designs.
+                </p>
+            </section>
+
+            <section class="skills">
+                <h2>Skills</h2>
+                <ul>
+                    <li>HTML – semantic structure</li>
+                    <li>CSS – layout, colors and simple animations</li>
+                    <li>JavaScript</li>
+                    <li>Node.js</li>
+                    <li>SQL</li>
+                    <li>Python (basics)</li>
+                    <li>Good Listening skills (with active mindset)</li>
+                    <li>Good communication skills</li>
+                </ul>
+            </section>
+
+            <section class="projects">
+                <h2>Some of My Recent Work</h2>
+                <p class="projects-intro">
+                    Showcasing my creativity and development skills through practical projects.
+                </p>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <h3>Weather App</h3>
+                        <p>
+                            A simple weather application that displays weather information for a city.
+                        </p>
+                        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Portfolio Website</h3>
+                        <p>
+                            A personal portfolio website to present my skills, projects, and contact details.
+                        </p>
+                        <p><strong>Technologies:</strong> HTML, CSS</p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Landing Page</h3>
+                        <p>
+                            A clean and modern landing page designed to highlight a product or service.
+                        </p>
+                        <p><strong>Technologies:</strong> HTML, CSS</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="contact">
+                <h2>Contact</h2>
+                <p>If you would like to get in touch, you can contact me at:</p>
+                <ul>
+                    <li>Email: <a href="mailto:shraddhak2805@gmail.com">shraddhak2805@gmail.com</a></li>
+                    <li>Phone: +91-8767259790</li>
+                    <li>LinkedIn: <a href="#" target="_blank">linkedin.com/in/shraddha-v-khalokar</a></li>
+                </ul>
+            </section>
+
+            <section class="work-together">
+                <h2>Let's Work Together</h2>
+                <p>
+                    Fill in your details below and share your message. I’d be happy to connect and discuss opportunities.
+                </p>
+
+                <form class="work-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="your-name">Your Name</label>
+                            <input
+                                type="text"
+                                id="your-name"
+                                name="your-name"
+                                placeholder="Enter your name"
+                                required
+                            />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="your-email">Your Email</label>
+                            <input
+                                type="email"
+                                id="your-email"
+                                name="your-email"
+                                placeholder="Enter your email"
+                                required
+                            />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="your-address">Your Address</label>
+                        <input
+                            type="text"
+                            id="your-address"
+                            name="your-address"
+                            placeholder="Enter your address"
+                        />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="your-message">Your Message</label>
+                        <textarea
+                            id="your-message"
+                            name="your-message"
+                            rows="4"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+
+                <p class="work-note">
+                    You can also email me directly at <strong>shraddhak2805@gmail.com</strong>.
+                </p>
+            </section>
+
+            <footer class="footer">
+                <p>Made with basic HTML &amp; CSS | LEVEL 1 – TASK 2</p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
